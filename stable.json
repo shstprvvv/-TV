@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "com.streamnator.app",
-  "versionCode": 8,
-  "versionName": "1.2.1",
-  "apkUrl": "https://raw.githubusercontent.com/shstprvvv/-TV/main/apk/klik-tv-1.2.1.apk",
-  "sha256": "d83bd8932f864b180023713529202054f7a9461ae008acaeac219c89f8cdbe43",
-  "sizeBytes": 3158913,
-  "notes": "Обновление КЛИК TV до версии 1.2.1. Проверка установки новой версии."
+  "versionCode": 18,
+  "versionName": "1.2.8.3-online-check",
+  "apkUrl": "https://raw.githubusercontent.com/shstprvvv/-TV/main/apk/klik-tv-1.2.8.3-online-check.apk",
+  "sha256": "616fc40813aeaa906bd828d01a28b17763fdc088dd506c3d09b890d043ff8416",
+  "sizeBytes": 3989065,
+  "notes": "Проверка обновления заводской версии КЛИК TV через GitHub."
 }
